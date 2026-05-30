@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Banana Harvest - History
+    </title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/history.css">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        🍌 Banana Harvest
+
+    </div>
+
+    <nav>
+
+        <button id="dashboardButton">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </button>
+
+        <button id="newHarvestButton">
+
+            <i class="fa-solid fa-plus"></i>
+
+            New Harvest
+
+        </button>
+
+        <button class="active">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            History
+
+        </button>
+
+    </nav>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="main-content">
+
+    <!-- HEADER -->
+
+    <div class="page-header">
+
+        <h1>
+            Harvest History 📋
+        </h1>
+
+        <p>
+            View all previous harvest records
+        </p>
+
+    </div>
+
+    <!-- FILTER CARD -->
+
+    <section class="filter-card">
+
+        <h2>
+            Search / Filter
+        </h2>
+
+        <div class="filter-grid">
+
+            <!-- DATE FROM -->
+
+            <div class="input-group">
+
+                <label>
+                    Date From
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input type="date"
+                           id="fromDate">
+
+                </div>
+
+            </div>
+
+            <!-- DATE TO -->
+
+            <div class="input-group">
+
+                <label>
+                    Date To
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input type="date"
+                           id="toDate">
+
+                </div>
+
+            </div>
+
+            <!-- TRADER -->
+
+            <div class="input-group">
+
+                <label>
+                    Trader
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <select id="traderFilter">
+
+                        <option value="">
+
+                            All Traders
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- VEHICLE -->
+
+            <div class="input-group">
+
+                <label>
+                    Vehicle Number
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-truck"></i>
+
+                    <input type="text"
+                           id="vehicleFilter"
+                           placeholder="Enter vehicle number">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BUTTONS -->
+
+        <div class="button-group">
+
+            <button type="button"
+                    class="search-btn"
+                    id="searchButton">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Search
+
+            </button>
+
+            <button type="button"
+                    class="reset-btn"
+                    id="resetButton">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                Reset
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- TABLE CARD -->
+
+    <section class="table-card">
+
+        <div class="table-top">
+
+            <h2>
+                Total Records:
+                <span id="totalRecords">
+                    0
+                </span>
+            </h2>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>Date</th>
+                <th>Trader</th>
+                <th>Trees</th>
+                <th>Weight</th>
+                <th>Amount</th>
+                <th>Raas</th>
+                <th>Vehicle</th>
+                <th>Action</th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="historyTableBody">
+
+            </tbody>
+
+        </table>
+
+        <!-- PAGINATION -->
+
+        <div class="pagination">
+
+            <button type="button">
+
+                <i class="fa-solid fa-angle-left"></i>
+
+            </button>
+
+            <button type="button"
+                    class="active-page">
+
+                1
+
+            </button>
+
+            <button type="button">
+
+                <i class="fa-solid fa-angle-right"></i>
+
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ========================= -->
+<!-- VIEW MODAL -->
+<!-- ========================= -->
+
+<div class="modal-overlay"
+     id="viewModal">
+
+    <div class="modal-box">
+
+        <!-- HEADER -->
+
+        <div class="modal-header">
+
+            <h2>
+
+                Harvest Details 🌱
+
+            </h2>
+
+            <button id="closeModalButton">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <!-- BODY -->
+
+        <div class="modal-body"
+             id="modalBody">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JS -->
+
+<script src="js/history.js"></script>
+
+</body>
+
+</html>

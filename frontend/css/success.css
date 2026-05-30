@@ -1,0 +1,382 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        to bottom,
+        #f2f8f0,
+        #d8f0d2
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+}
+
+/* =========================
+   BACKGROUND CIRCLES
+========================= */
+
+.background-circle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(0,128,0,0.08);
+
+    animation:floatCircle 6s infinite ease-in-out;
+}
+
+.one{
+    width:350px;
+    height:350px;
+
+    top:-100px;
+    left:-100px;
+}
+
+.two{
+    width:250px;
+    height:250px;
+
+    bottom:-70px;
+    right:-50px;
+
+    animation-delay:1s;
+}
+
+.three{
+    width:180px;
+    height:180px;
+
+    top:120px;
+    right:180px;
+
+    animation-delay:2s;
+}
+
+@keyframes floatCircle{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.success-container{
+
+    width:700px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:50px;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:10;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    animation:popup 0.8s ease;
+}
+
+@keyframes popup{
+
+    from{
+        transform:scale(0.8);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/* =========================
+   CHECK
+========================= */
+
+.check-box{
+
+    width:130px;
+    height:130px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#e8f5e9;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    animation:checkPulse 2s infinite;
+}
+
+@keyframes checkPulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.check-circle{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:#008000;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.check-circle i{
+
+    color:white;
+
+    font-size:42px;
+}
+
+/* =========================
+   FARMER SECTION
+========================= */
+
+.farmer-section{
+
+    margin-top:35px;
+
+    position:relative;
+
+    height:140px;
+}
+
+.farmer{
+
+    font-size:80px;
+
+    position:absolute;
+
+    left:180px;
+
+    animation:farmerMove 3s infinite ease-in-out;
+}
+
+@keyframes farmerMove{
+
+    0%{
+        transform:translateX(0px);
+    }
+
+    50%{
+        transform:translateX(12px);
+    }
+
+    100%{
+        transform:translateX(0px);
+    }
+}
+
+.banana-tree{
+
+    position:absolute;
+
+    right:180px;
+
+    font-size:90px;
+
+    animation:treeSwing 3s infinite ease-in-out;
+}
+
+@keyframes treeSwing{
+
+    0%{
+        transform:rotate(-2deg);
+    }
+
+    50%{
+        transform:rotate(2deg);
+    }
+
+    100%{
+        transform:rotate(-2deg);
+    }
+}
+
+.banana-group{
+
+    position:absolute;
+
+    right:140px;
+    bottom:10px;
+
+    font-size:30px;
+
+    animation:bananaFloat 2s infinite ease-in-out;
+}
+
+@keyframes bananaFloat{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.success-container h1{
+
+    margin-top:25px;
+
+    font-size:42px;
+
+    color:#111;
+}
+
+.success-container p{
+
+    margin-top:18px;
+
+    font-size:24px;
+
+    color:#008000;
+
+    font-weight:bold;
+}
+
+.description{
+
+    margin-top:25px;
+
+    color:#555;
+
+    font-size:20px;
+
+    line-height:34px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+#loginButton{
+
+    width:100%;
+    height:70px;
+
+    margin-top:40px;
+
+    border:none;
+    border-radius:14px;
+
+    background:linear-gradient(
+        to right,
+        #006400,
+        #008000
+    );
+
+    color:white;
+
+    font-size:24px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+#loginButton:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,128,0,0.25);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .success-container{
+
+        width:92%;
+        padding:30px;
+    }
+
+    .success-container h1{
+
+        font-size:32px;
+    }
+
+    .description{
+
+        font-size:18px;
+    }
+
+    .farmer{
+
+        left:70px;
+    }
+
+    .banana-tree{
+
+        right:70px;
+    }
+
+    .banana-group{
+
+        right:35px;
+    }
+}

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Banana Harvest Dashboard
+    </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<div class="sidebar">
+
+    <!-- LOGO -->
+
+    <div class="sidebar-logo">
+
+        <div class="logo-circle">
+            🍌
+        </div>
+
+        <h1>
+            Banana Harvest
+        </h1>
+
+    </div>
+
+    <!-- MENU -->
+
+    <div class="menu">
+
+        <div class="menu-item active">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>
+                Dashboard
+            </span>
+
+        </div>
+
+        <div class="menu-item"
+             id="newHarvestButton">
+
+            <i class="fa-solid fa-plus"></i>
+
+            <span>
+                New Harvest
+            </span>
+
+        </div>
+
+        <div class="menu-item"
+             id="historyButton">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            <span>
+                History
+            </span>
+
+        </div>
+
+        <div class="menu-item">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>
+                Farmers
+            </span>
+
+        </div>
+
+        <div class="menu-item">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>
+                Reports
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="sidebar-bottom">
+
+        <div class="logout-btn">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+
+<div class="main-content">
+
+    <!-- TOP BAR -->
+
+    <div class="topbar">
+
+        <div>
+
+            <h1 class="dashboard-title">
+
+                Dashboard 🌿
+
+            </h1>
+
+            <p class="dashboard-subtitle">
+
+                Welcome back farmer
+
+            </p>
+
+        </div>
+
+        <div class="topbar-right">
+
+            <div class="notification">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <div class="notification-dot"></div>
+
+            </div>
+
+            <div class="profile">
+
+                👨‍🌾
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- HERO CARD -->
+
+    <div class="hero-card">
+
+        <div class="hero-left">
+
+            <h1>
+
+                Banana Harvest
+                Management System 🍌
+
+            </h1>
+
+            <p>
+
+                Manage harvests, farmers,
+                reports and analytics easily.
+
+            </p>
+
+            <button id="startHarvestButton">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Start New Harvest
+
+            </button>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="sun"></div>
+
+            <div class="tree">
+                🌴
+            </div>
+
+            <div class="farmer">
+                👨‍🌾
+            </div>
+
+            <div class="banana">
+                🍌🍌🍌
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats-container">
+
+        <!-- CARD 1 -->
+
+        <div class="stats-card">
+
+            <div class="stats-icon green">
+
+                <i class="fa-solid fa-weight-scale"></i>
+
+            </div>
+
+            <div>
+
+                <h2 id="totalHarvestKg">
+                    0 KG
+                </h2>
+
+                <p>
+                    Total Harvest
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="stats-card">
+
+            <div class="stats-icon yellow">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <div>
+
+                <h2 id="totalFarmers">
+                    0
+                </h2>
+
+                <p>
+                    Farmers
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="stats-card">
+
+            <div class="stats-icon blue">
+
+                <i class="fa-solid fa-truck"></i>
+
+            </div>
+
+            <div>
+
+                <h2 id="totalVehicles">
+                    0
+                </h2>
+
+                <p>
+                    Vehicles
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RECENT HARVEST -->
+
+    <div class="recent-section">
+
+        <div class="section-header">
+
+            <h2>
+                Recent Harvests
+            </h2>
+
+            <button id="viewAllButton">
+
+                View All
+
+            </button>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>
+                    Trader
+                </th>
+
+                <th>
+                    Vehicle
+                </th>
+
+                <th>
+                    Weight
+                </th>
+
+                <th>
+                    RAS
+                </th>
+
+                <th>
+                    Status
+                </th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="recentHarvestTable">
+
+            <tr>
+
+                <td colspan="5">
+
+                    Loading Harvests...
+
+                </td>
+
+            </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

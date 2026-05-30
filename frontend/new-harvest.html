@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Banana Harvest - New Harvest
+    </title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/new-harvest.css">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- SIDEBAR -->
+<!-- ========================= -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        🍌 Banana Harvest
+
+    </div>
+
+    <nav>
+
+        <button id="dashboardButton">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </button>
+
+        <button class="active">
+
+            <i class="fa-solid fa-plus"></i>
+
+            New Harvest
+
+        </button>
+
+        <button id="historyButton">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            History
+
+        </button>
+
+    </nav>
+
+</aside>
+
+<!-- ========================= -->
+<!-- MAIN CONTENT -->
+<!-- ========================= -->
+
+<main class="main-content">
+
+    <!-- HEADER -->
+
+    <div class="page-header">
+
+        <h1>
+            New Harvest 🌱
+        </h1>
+
+        <p>
+            Add new banana harvest details
+        </p>
+
+    </div>
+
+    <!-- MAIN CARD -->
+
+    <section class="harvest-card">
+
+        <!-- TOP GREEN BANNER -->
+
+        <div class="top-banner">
+
+            <div class="banner-left">
+
+                🌴
+
+            </div>
+
+            <div class="banner-right">
+
+                👨‍🌾
+
+            </div>
+
+        </div>
+
+        <!-- FORM -->
+
+        <form id="harvestForm">
+
+            <div class="form-grid">
+
+                <!-- TRADER NAME -->
+
+                <div class="input-group">
+
+                    <label>
+                        Trader Name
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <input type="text"
+                               id="traderName"
+                               placeholder="Enter trader name"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <!-- TOTAL TREES -->
+
+                <div class="input-group">
+
+                    <label>
+                        Total Trees
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-tree"></i>
+
+                        <input type="number"
+                               id="totalTrees"
+                               placeholder="Enter total trees"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <!-- EMPTY VEHICLE WEIGHT -->
+
+                <div class="input-group">
+
+                    <label>
+                        Empty Vehicle Weight
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-truck"></i>
+
+                        <input type="number"
+                               id="emptyWeight"
+                               placeholder="Enter empty weight"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <!-- LOADED VEHICLE WEIGHT -->
+
+                <div class="input-group">
+
+                    <label>
+                        Loaded Vehicle Weight
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-weight-scale"></i>
+
+                        <input type="number"
+                               id="loadedWeight"
+                               placeholder="Enter loaded weight"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <!-- ACTUAL WEIGHT -->
+
+                <div class="input-group">
+
+                    <label>
+                        Actual Harvest Weight
+                    </label>
+
+                    <div class="input-box readonly-box">
+
+                        <i class="fa-solid fa-scale-balanced"></i>
+
+                        <input type="text"
+                               id="actualWeight"
+                               placeholder="Auto Calculated"
+                               readonly>
+
+                    </div>
+
+                </div>
+
+                <!-- HARVEST RATE -->
+
+                <div class="input-group">
+
+                    <label>
+                        Harvest Rate
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <input type="number"
+                               id="harvestRate"
+                               placeholder="Enter rate"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <!-- RAAS -->
+
+                <div class="input-group">
+
+                    <label>
+                        Raas (Weight Per Tree)
+                    </label>
+
+                    <div class="input-box readonly-box">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <input type="text"
+                               id="raasValue"
+                               placeholder="Auto Calculated"
+                               readonly>
+
+                    </div>
+
+                </div>
+
+                <!-- VEHICLE NUMBER -->
+
+                <div class="input-group">
+
+                    <label>
+                        Vehicle Number
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <input type="text"
+                               id="vehicleNumber"
+                               placeholder="Enter vehicle number"
+                               required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button type="submit"
+                    class="save-button">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Harvest
+
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<!-- JS -->
+
+<script src="js/new-harvest.js"></script>
+
+</body>
+
+</html>

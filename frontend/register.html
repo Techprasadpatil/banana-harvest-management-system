@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Banana Harvest Register
+    </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/register.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+     TOP NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+    <div class="logo-section">
+
+        <div class="logo-circle">
+            🍌
+        </div>
+
+        <h1 class="logo-text">
+            Banana Harvest
+        </h1>
+
+    </div>
+
+    <div class="nav-right">
+
+        <i class="fa-regular fa-bell bell-icon"></i>
+
+        <p>
+            Already have an account?
+        </p>
+
+        <a href="login.html">
+            Login
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- =========================
+     MAIN CONTAINER
+========================= -->
+
+<div class="main-container">
+
+    <!-- =====================
+         LEFT SECTION
+    ====================== -->
+
+    <div class="left-section">
+
+        <div class="banana-card">
+
+            <div class="sun"></div>
+
+            <div class="banana-tree">
+                🌴
+            </div>
+
+            <div class="banana-group">
+                🍌🍌🍌
+            </div>
+
+        </div>
+
+        <h1 class="welcome-title">
+
+            Welcome to
+
+            <span>
+                Banana Harvest 🌿
+            </span>
+
+        </h1>
+
+        <p class="welcome-text">
+
+            Create your account to manage
+            banana harvest records easily.
+
+        </p>
+
+        <!-- FEATURES -->
+
+        <div class="feature-box">
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <div>
+
+                <h3>
+                    Secure & Safe
+                </h3>
+
+                <p>
+                    Your data stays protected.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="feature-box">
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-chart-column"></i>
+            </div>
+
+            <div>
+
+                <h3>
+                    Easy Management
+                </h3>
+
+                <p>
+                    Track harvest records easily.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="feature-box">
+
+            <div class="feature-icon">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div>
+
+                <h3>
+                    Track History
+                </h3>
+
+                <p>
+                    View past harvest records.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =====================
+         RIGHT SECTION
+    ====================== -->
+
+    <div class="right-section">
+
+        <h1 class="form-title">
+            Create Account
+        </h1>
+
+        <p class="form-subtitle">
+
+            Fill in the details below
+            to create your account
+
+        </p>
+
+        <!-- FORM -->
+
+        <form id="registerForm">
+
+            <!-- ROW -->
+
+            <div class="input-row">
+
+                <!-- FULL NAME -->
+
+                <div class="input-group">
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <input type="text"
+                               id="fullName"
+                               placeholder="Enter full name"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <!-- EMAIL -->
+
+                <div class="input-group">
+
+                    <label>
+                        Email Address
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input type="email"
+                               id="email"
+                               placeholder="Enter email address"
+                               required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PHONE -->
+
+            <div class="input-group">
+
+                <label>
+                    Phone Number
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input type="text"
+                           id="phone"
+                           placeholder="Enter phone number"
+                           required>
+
+                </div>
+
+            </div>
+
+            <!-- USERNAME -->
+
+            <div class="input-group">
+
+                <label>
+                    Username
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <input type="text"
+                           id="username"
+                           placeholder="Choose username"
+                           required>
+
+                </div>
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-group">
+
+                <label>
+                    Password
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password"
+                           id="password"
+                           placeholder="Create password"
+                           required>
+
+                </div>
+
+            </div>
+
+            <!-- CONFIRM PASSWORD -->
+
+            <div class="input-group">
+
+                <label>
+                    Confirm Password
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password"
+                           id="confirmPassword"
+                           placeholder="Confirm password"
+                           required>
+
+                </div>
+
+            </div>
+
+            <!-- ROLE -->
+
+            <div class="input-group">
+
+                <label>
+                    Role
+                </label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <select id="role">
+
+                        <option value="FARMER">
+                            Farmer
+                        </option>
+
+                        <option value="TRADER">
+                            Trader
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- TERMS -->
+
+            <div class="terms-box">
+
+                <input type="checkbox"
+                       id="terms"
+                       required>
+
+                <label for="terms">
+
+                    I agree to the
+                    Terms & Conditions
+
+                </label>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button type="submit"
+                    class="register-btn">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Create Account
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="js/register.js"></script>
+
+</body>
+</html>

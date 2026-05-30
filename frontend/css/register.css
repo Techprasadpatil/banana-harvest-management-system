@@ -1,0 +1,491 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f4f6f3;
+    overflow-x: hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width: 100%;
+    height: 80px;
+
+    background: linear-gradient(
+        to right,
+        #006400,
+        #008000
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-left: 35px;
+    padding-right: 35px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.logo-section{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-circle{
+    width: 50px;
+    height: 50px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+
+    animation: rotateBanana 4s infinite linear;
+}
+
+@keyframes rotateBanana{
+
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.logo-text{
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    color: white;
+}
+
+.nav-right a{
+    color: #ffd54f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bell-icon{
+    font-size: 22px;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.main-container{
+    width: 96%;
+
+    margin: 30px auto;
+
+    background: white;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   LEFT SECTION
+========================= */
+
+.left-section{
+    width: 38%;
+
+    background: #eef5eb;
+
+    padding: 35px;
+
+    animation: fadeLeft 1s ease;
+}
+
+@keyframes fadeLeft{
+
+    from{
+        transform: translateX(-60px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.banana-card{
+    width: 100%;
+    height: 330px;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        to bottom,
+        #e8f5e9,
+        #c8e6c9
+    );
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sun{
+    width: 110px;
+    height: 110px;
+
+    background: #ffeb3b;
+
+    border-radius: 50%;
+
+    position: absolute;
+    top: 60px;
+    right: 70px;
+
+    box-shadow: 0 0 40px #ffeb3b;
+
+    animation: glowSun 2s infinite alternate;
+}
+
+@keyframes glowSun{
+
+    from{
+        transform: scale(1);
+    }
+
+    to{
+        transform: scale(1.1);
+    }
+}
+
+.banana-tree{
+    font-size: 130px;
+
+    position: absolute;
+    left: 40px;
+    bottom: 20px;
+
+    animation: treeMove 3s infinite ease-in-out;
+}
+
+@keyframes treeMove{
+
+    0%{
+        transform: rotate(-2deg);
+    }
+
+    50%{
+        transform: rotate(2deg);
+    }
+
+    100%{
+        transform: rotate(-2deg);
+    }
+}
+
+.banana-group{
+    position: absolute;
+    left: 130px;
+    bottom: 90px;
+
+    font-size: 32px;
+
+    animation: bananaFloat 2s infinite ease-in-out;
+}
+
+@keyframes bananaFloat{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-8px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome-title{
+    margin-top: 28px;
+
+    font-size: 45px;
+    line-height: 60px;
+}
+
+.welcome-title span{
+    color: #007a1f;
+}
+
+.welcome-text{
+    margin-top: 15px;
+
+    color: #555;
+
+    font-size: 20px;
+    line-height: 34px;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.feature-box{
+    margin-top: 30px;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 18px;
+}
+
+.feature-icon{
+    width: 65px;
+    height: 65px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #007a1f;
+
+    font-size: 26px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feature-box h3{
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.feature-box p{
+    color: #555;
+    font-size: 17px;
+}
+
+/* =========================
+   RIGHT SECTION
+========================= */
+
+.right-section{
+    width: 62%;
+
+    padding: 45px;
+
+    animation: fadeRight 1s ease;
+}
+
+@keyframes fadeRight{
+
+    from{
+        transform: translateX(60px);
+        opacity: 0;
+    }
+
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.form-title{
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.form-subtitle{
+    margin-top: 10px;
+
+    color: #666;
+
+    font-size: 21px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+form{
+    margin-top: 35px;
+}
+
+.input-row{
+    display: flex;
+    gap: 25px;
+}
+
+.input-group{
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.input-group label{
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.input-box{
+    width: 100%;
+    height: 68px;
+
+    border: 1px solid #d7d7d7;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 18px;
+    padding-right: 18px;
+
+    transition: 0.3s;
+}
+
+.input-box:hover{
+    border-color: #008000;
+}
+
+.input-box:focus-within{
+
+    border-color: #008000;
+
+    box-shadow: 0 0 10px rgba(0,128,0,0.2);
+}
+
+.input-box i{
+    font-size: 22px;
+    color: #555;
+}
+
+.input-box input{
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    margin-left: 15px;
+
+    font-size: 18px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.register-btn{
+    width: 100%;
+    height: 72px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        to right,
+        #006400,
+        #008000
+    );
+
+    color: white;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 15px;
+}
+
+.register-btn:hover{
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(0,128,0,0.3);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 1200px){
+
+    .main-container{
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section{
+        width: 100%;
+    }
+}
+
+@media(max-width: 768px){
+
+    .input-row{
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-title{
+        font-size: 38px;
+    }
+
+    .welcome-title{
+        font-size: 35px;
+        line-height: 45px;
+    }
+
+    .right-section,
+    .left-section{
+        padding: 25px;
+    }
+}
