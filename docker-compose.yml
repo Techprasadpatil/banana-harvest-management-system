@@ -1,0 +1,18 @@
+services:
+
+  mysql-db:
+    image: mysql:8
+    container_name: mysql-db
+    environment:
+      MYSQL_ROOT_PASSWORD: 1234
+      MYSQL_DATABASE: banana_harvest
+    ports:
+      - "3307:3306"
+
+  banana-app:
+    build: .
+    container_name: banana-app
+    ports:
+      - "8082:8080"
+    depends_on:
+      - mysql-db
